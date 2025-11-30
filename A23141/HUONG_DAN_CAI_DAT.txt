@@ -1,0 +1,186 @@
+# Hướng Dẫn Cài Đặt Dự Án WebShop
+
+## 1. Yêu Cầu Hệ Thống
+
+Dự án WebShop được xây dựng trên nền tảng CodeIgniter và yêu cầu các công cụ sau:
+
+- **XAMPP** (bao gồm Apache, MySQL, PHP)
+- **VS Code** (để chỉnh sửa mã nguồn)
+
+---
+
+## 2. Tải Về Các Ứng Dụng Cần Thiết
+
+### 2.1 Tải XAMPP
+
+XAMPP là một gói phần mềm tích hợp Apache, MySQL, PHP và Perl. Bạn có thể tải XAMPP từ:
+
+**Link tải:** https://www.apachefriends.org/download.html
+
+Chọn phiên bản XAMPP phù hợp với hệ điều hành của bạn (Windows).
+
+### 2.2 Tải VS Code
+
+VS Code là trình soạn thảo mã nguồn mạnh mẽ được phát triển bởi Microsoft.
+
+**Link tải:** https://code.visualstudio.com/download
+
+Chọn phiên bản phù hợp với hệ điều hành của bạn (Windows).
+
+---
+
+## 3. Cài Đặt XAMPP
+
+### Bước 1: Cài Đặt XAMPP
+
+1. Chạy file cài đặt XAMPP vừa tải về
+2. Chọn đường dẫn cài đặt mặc định: `C:\xampp`
+3. Hoàn tất quá trình cài đặt
+
+### Bước 2: Khởi Động XAMPP
+
+1. Nhấp chuột phải vào **XAMPP Control Panel** và chọn **"Run as administrator"** (Chạy với quyền quản trị viên)
+2. Trong cửa sổ XAMPP Control Panel:
+   - Nhấn nút **"Start"** bên cạnh **Apache**
+   - Nhấn nút **"Start"** bên cạnh **MySQL**
+   
+3. Chờ cho đến khi cả hai dịch vụ hiển thị trạng thái "Running" (Đang chạy)
+
+---
+
+## 4. Cài Đặt VS Code
+
+1. Chạy file cài đặt VS Code vừa tải về
+2. Thực hiện theo các bước hướng dẫn cài đặt
+3. Hoàn tất quá trình cài đặt
+
+---
+
+## 5. Giải Nén và Đặt Mã Nguồn
+
+### Bước 1: Giải Nén Dự Án
+
+1. Tải dự án về máy tính (dạng file nén)
+2. Giải nén file source code vào đường dẫn: **`C:\xampp\htdocs`**
+3. **Lưu ý quan trọng:** Giải nén trực tiếp folder **`webshop`** vào `C:\xampp\htdocs`, không phải folder `A23141/webshop`
+
+   Cấu trúc thư mục phải như sau:
+   ```
+   C:\xampp\htdocs\
+   └── webshop\
+       ├── application\
+       ├── system\
+       ├── public\
+       ├── database\
+       ├── index.php
+       └── ...
+   ```
+
+---
+
+## 6. Tạo Database và Import Dữ Liệu
+
+### Bước 1: Truy Cập PhpMyAdmin
+
+1. Mở trình duyệt web (Chrome, Cốc Cốc, Firefox, v.v.)
+2. Truy cập URL: `http://localhost/phpmyadmin/`
+3. Đăng nhập với thông tin mặc định của XAMPP
+
+### Bước 2: Tạo Database
+
+1. Nhấp vào tab **"Databases"** (Cơ sở dữ liệu)
+2. Trong ô **"Create new database"**, nhập tên: **`northwind`**
+3. Chọn Collation: **`utf8mb4_general_ci`** (hỗ trợ tiếng Việt)
+4. Nhấp nút **"Create"** (Tạo)
+
+### Bước 3: Import Dữ Liệu
+
+1. Chọn database **`northwind`** vừa tạo
+2. Nhấp vào tab **"Import"** (Nhập)
+3. Nhấp nút **"Choose File"** (Chọn File) và định vị tới file:
+   ```
+   C:\xampp\htdocs\webshop\database\northwind.sql
+   ```
+4. Nhấp nút **"Import"** để nhập dữ liệu
+
+   Chờ cho đến khi hiển thị thông báo "Import has been successfully finished" (Nhập dữ liệu thành công)
+
+---
+
+## 7. Cấu Hình Biến Môi Trường PHP
+
+Để có thể chạy lệnh PHP từ bất kỳ đâu trong Command Prompt hoặc PowerShell, hãy thêm đường dẫn PHP vào biến môi trường PATH.
+
+### Bước 1: Mở System Environment Variables
+
+1. Nhấp **Windows Key** (phím Windows) trên bàn phím
+2. Gõ: **"Edit the system environment variables"** (Sửa các biến môi trường hệ thống)
+3. Nhấp vào kết quả đầu tiên
+
+### Bước 2: Chỉnh Sửa Biến PATH
+
+1. Trong cửa sổ **"System Properties"**, nhấp nút **"Environment Variables..."** (Biến Môi Trường)
+2. Trong phần **"System variables"** (Biến hệ thống), tìm và chọn **"Path"**
+3. Nhấp nút **"Edit"** (Chỉnh sửa)
+4. Nhấp nút **"New"** (Mới)
+5. Dán đường dẫn sau:
+   ```
+   C:\xampp\php
+   ```
+6. Nhấp **"OK"** để lưu các thay đổi
+
+---
+
+## 8. Chạy Ứng Dụng Web
+
+### Truy Cập WebShop
+
+1. Mở trình duyệt web (Chrome, Cốc Cốc, Firefox, v.v.)
+2. Truy cập URL: **`http://localhost/webshop/`**
+3. Ứng dụng web mua sắm sẽ được hiển thị
+
+---
+
+## 9. Khắc Phục Sự Cố
+
+### Lỗi: "Cannot connect to server"
+
+- **Giải pháp:** Đảm bảo XAMPP đã khởi động Apache và MySQL (chạy với quyền admin)
+
+### Lỗi: "No such file or directory"
+
+- **Giải pháp:** Kiểm tra đường dẫn file northwind.sql có chính xác hay không
+
+### Lỗi: "502 Bad Gateway"
+
+- **Giải pháp:** Khởi động lại Apache từ XAMPP Control Panel
+
+### Lỗi: "Ký tự tiếng Việt bị lỗi"
+
+- **Giải pháp:** Kiểm tra Collation khi tạo database có phải là `utf8mb4_general_ci` không
+
+---
+
+## 10. Các Bước Tiếp Theo
+
+Sau khi cài đặt thành công:
+
+1. Mở VS Code
+2. Nhấp **"File"** → **"Open Folder"** (Mở Thư Mục)
+3. Chọn thư mục: `C:\xampp\htdocs\webshop`
+4. Bắt đầu chỉnh sửa mã nguồn
+
+---
+
+## 11. Liên Hệ Hỗ Trợ
+
+Nếu gặp bất kỳ vấn đề nào trong quá trình cài đặt, vui lòng:
+
+- Kiểm tra lại các bước hướng dẫn trên
+- Xem tài liệu chính thức: 
+  - XAMPP: https://www.apachefriends.org/
+  - CodeIgniter: https://codeigniter.com/
+
+---
+
+**Chúc bạn cài đặt thành công!**

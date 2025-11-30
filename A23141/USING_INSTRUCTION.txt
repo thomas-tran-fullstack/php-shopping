@@ -1,0 +1,542 @@
+# WebShop Web Application User Guide
+
+## Table of Contents
+
+1. [Introduction](#1-introduction)
+2. [Admin Panel Guide](#2-admin-panel-guide)
+3. [Shopping Page Guide (Client)](#3-shopping-page-guide-client)
+4. [Default Accounts](#4-default-accounts)
+5. [Troubleshooting](#5-troubleshooting)
+
+---
+
+## 1. Introduction
+
+WebShop is an online shopping web application with two main types of users:
+
+- **Admin (Administrator):** Manage products, categories, orders, customers, and advertising banners
+- **Customer (Client):** Browse products, shop, checkout, and manage orders
+
+---
+
+## 2. Admin Panel Guide
+
+### 2.1 Access Admin Panel
+
+1. Open a web browser
+2. Enter URL: **`http://localhost/webshop/admin`**
+3. The Admin login page will be displayed
+
+### 2.2 Admin Login
+
+1. Enter **Email**: `admin@cusc.com`
+2. Enter **Password**: `admin`
+3. Click the **"Login"** button
+4. If successful, you will be redirected to the Admin Dashboard
+
+### 2.3 Management Features
+
+#### A. Product Management (CRUD - Create, Read, Update, Delete)
+
+**Access:** Find **"Products"** menu
+
+**Features:**
+- **View list:** Display all products with basic information
+- **Add new product:**
+  1. Click **"Add Product"** or **"Add New"** button
+  2. Enter product information:
+     - Product name
+     - Product description
+     - Price
+     - Stock quantity
+     - Product category
+     - Product image
+  3. Click **"Save"** to create the product
+
+- **Edit product:**
+  1. Click on the product name or **"Edit"** button
+  2. Change the necessary information
+  3. Click **"Update"** to save changes
+
+- **Delete product:**
+  1. Find the product to delete
+  2. Click **"Delete"** button
+  3. Confirm when asked
+
+#### B. Category Management
+
+**Access:** Find **"Categories"** menu
+
+**Features:**
+- **View category list**
+- **Add new category:**
+  1. Click **"Add Category"** button
+  2. Enter category name
+  3. Click **"Save"**
+
+- **Edit category:**
+  1. Click on the category name
+  2. Change information
+  3. Click **"Update"**
+
+- **Delete category:**
+  1. Click **"Delete"** button
+  2. Confirm deletion
+
+#### C. Slider Management (Advertising Banners)
+
+**Access:** Find **"Sliders"** or **"Banners"** menu
+
+**Features:**
+- **View slider/banner list**
+- **Add new slider:**
+  1. Click **"Add Slider"** button
+  2. Enter banner title
+  3. Upload banner image
+  4. Enter link URL (if any)
+  5. Click **"Save"**
+
+- **Edit slider:**
+  1. Click on the banner to edit
+  2. Change information
+  3. Click **"Update"**
+
+- **Delete slider:**
+  1. Click **"Delete"** button
+  2. Confirm deletion
+
+#### D. Staff Management (Only for lower roles)
+
+**Access:** Find **"Staff"** menu
+
+**Features:**
+- **View staff list**
+- **Add new staff:**
+  1. Click **"Add Staff"** button
+  2. Enter information:
+     - Staff name
+     - Email
+     - Password
+     - Role/Permission
+  3. Click **"Save"**
+
+- **Edit staff:**
+  1. Click on staff name
+  2. Change information
+  3. Click **"Update"**
+
+- **Delete staff:**
+  1. Click **"Delete"** button
+  2. Confirm deletion
+
+**Note:** Only admin or staff with higher roles can manage staff
+
+### 2.4 Order Management
+
+**Access:** Find **"Orders"** menu
+
+#### View Invoice Details
+
+1. Click on the order ID or **"Details"** button
+2. Window displays:
+   - Customer information
+   - List of products in the order
+   - Total amount
+   - Order status
+
+#### Confirm Payment
+
+1. Open order details
+2. Find **"Confirm Payment"** button
+3. Click to confirm customer has paid
+4. Status will update to **"Paid"**
+
+#### Manage Shipping Status
+
+**Available statuses:**
+- Not yet shipped
+- Confirmed shipped
+- Delivered
+- Cancelled
+
+**Change status:**
+1. Open order details
+2. Find **"Status"** dropdown
+3. Select new status
+4. Click **"Update"**
+
+#### Cancel Order
+
+**Can cancel when:**
+- Status is **"Not yet shipped"** or **"Confirmed shipped"**
+
+**How to cancel:**
+1. Open order details
+2. Click **"Cancel Order"** button
+3. Confirm cancellation when asked
+
+### 2.5 Customer Management
+
+**Access:** Find **"Customers"** menu
+
+#### View Customer Details
+
+1. Click on customer name or **"Details"** button
+2. Window displays:
+   - Personal information (Name, Email, Phone, Address)
+   - All placed orders
+   - Total spending
+   - Transaction history
+
+#### View Customer's Orders
+
+1. Open customer details
+2. Find **"Order History"** section
+3. All orders will be displayed
+
+#### Delete Order History
+
+1. Open customer details
+2. Find **"Clear History"** button (if available)
+3. Confirm deletion when asked
+
+**Note:** This action may not be reversible
+
+---
+
+## 3. Shopping Page Guide (Client)
+
+### 3.1 Access Shopping Page
+
+1. Open a web browser
+2. Enter URL: **`http://localhost/webshop/`**
+3. The shopping homepage will be displayed
+
+### 3.2 Login / Register Account
+
+#### Login
+
+1. Click the **"Login"** button in the top right corner
+2. Enter **Email** and **Password**
+3. Click the **"Login"** button
+
+**Sample accounts:**
+- Email: `khachhang@cusc.com` | Password: `user`
+- Email: `khachhang2@cusc.com` | Password: `user`
+
+#### Register New Account
+
+1. Click **"Register"** or **"Sign Up"** button
+2. Enter information:
+   - **Full Name:** Your full name
+   - **Email:** Valid email address
+   - **Phone Number:** Contact phone number
+   - **Address:** Shipping address
+   - **Password:** Password (at least 6 characters)
+   - **Confirm Password:** Re-enter password
+3. Click **"Register"** button
+4. Account will be created and you will be automatically logged in
+
+### 3.3 Browse and Search Products
+
+#### Browse by Category
+
+1. In the left menu or top navigation, select **product category**
+2. Products in that category will be displayed
+
+#### Search Products
+
+1. Find **"Search"** box at the top of page
+2. Enter product keyword (example: "shirt", "pants", "shoes")
+3. Click **"Search"** button or press **Enter**
+4. Search results will be displayed
+
+#### Sort Products
+
+1. Find **"Sort by"** dropdown
+2. Choose option:
+   - Newest
+   - Price: Low to High
+   - Price: High to Low
+   - Best Sellers
+   - Most Reviewed
+
+### 3.4 View Product Details
+
+1. Click on product image or name
+2. Product detail page will open with:
+   - **Product image** (can zoom)
+   - **Product name**
+   - **Price**
+   - **Detailed description**
+   - **Star rating** from other customers
+   - **Customer reviews**
+   - **Stock quantity**
+
+### 3.5 Add Product to Cart
+
+1. On the product detail page, find **"Quantity"** field
+2. Enter quantity needed (must be greater than 0)
+3. Click **"Add to Cart"** button
+4. "Added to cart" notification will appear
+5. Cart will update with the product quantity
+
+### 3.6 Cart Management
+
+#### View Cart
+
+1. Click the **"Cart"** icon in the top right corner
+2. List of products in cart will display with:
+   - Product name
+   - Unit price
+   - Quantity
+   - Total price
+
+#### Change Quantity
+
+1. In the cart, find **"Quantity"** field for the product
+2. Change the quantity
+3. Total price will automatically update
+
+#### Remove Product from Cart
+
+1. Find **"Remove"** button next to the product
+2. Click to remove
+3. Product will be removed from cart
+
+#### View Total Amount
+
+1. At the bottom of the cart, find **"Order Summary"** section
+2. Displays:
+   - **Subtotal:** Total product value
+   - **Shipping Fee:** (if any)
+   - **Total:** Total amount to pay
+
+### 3.7 Checkout (Payment)
+
+1. In the cart, click **"Checkout"** button
+2. Checkout page will open with steps:
+
+#### Step 1: Confirm Shipping Information
+
+1. Check shipping information:
+   - **Full Name**
+   - **Phone Number**
+   - **Address**
+2. Edit if necessary
+3. Click **"Continue"**
+
+#### Step 2: Choose Payment Method
+
+1. Select one of the payment methods:
+   - **Cash on Delivery (COD)**
+   - **Bank Transfer**
+   - **E-Wallet** (if available)
+2. Click **"Continue"**
+
+#### Step 3: Confirm Order
+
+1. Review:
+   - Product list
+   - Total amount
+   - Shipping information
+   - Payment method
+2. Click **"Place Order"** button
+3. Order will be created and an order ID will be assigned
+
+### 3.8 View Orders
+
+#### View Order History
+
+1. Log in to your account
+2. Click your account name in top right → **"My Account"**
+3. Find **"Order History"** section
+4. All orders will be displayed
+
+#### View Order Details
+
+1. Click on the order ID
+2. Order details will open showing:
+   - Order ID
+   - Order date
+   - Order status
+   - Product list
+   - Total amount
+   - Shipping information
+
+#### Track Order Status
+
+Possible statuses:
+- **Not confirmed:** Admin has not confirmed order
+- **Confirmed:** Admin confirmed, preparing items
+- **Not yet shipped:** Order ready to ship
+- **Confirmed shipped:** Order in transit
+- **Delivered:** Customer received order
+- **Cancelled:** Order cancelled
+
+### 3.9 Product Reviews and Comments
+
+#### Leave a Comment
+
+1. Open product detail page
+2. Scroll down to **"Reviews"** or **"Comments"** section
+3. Enter your comment
+4. Click **"Submit Comment"** button
+
+#### Leave a Rating
+
+1. In the review section, find **"Rating"**
+2. Click on stars (1-5 stars)
+3. Submit your comment with rating
+
+### 3.10 Account Management
+
+#### View Account Information
+
+1. Log in and click your account name in top right
+2. Select **"My Account"**
+3. View information:
+   - Full Name
+   - Email
+   - Phone Number
+   - Address
+
+#### Update Information
+
+1. On account page, click **"Edit"** button
+2. Change necessary information
+3. Click **"Save Changes"**
+
+#### Change Password
+
+1. On account page, find **"Change Password"**
+2. Enter:
+   - **Old Password**
+   - **New Password**
+   - **Confirm New Password**
+3. Click **"Update"**
+
+#### Logout
+
+1. Click your account name in top right
+2. Select **"Logout"**
+3. You will be logged out of the system
+
+---
+
+## 4. Default Accounts
+
+### Admin
+
+| Field | Value |
+|-------|-------|
+| Email | `admin@cusc.com` |
+| Password | `admin` |
+| Role | Administrator |
+
+### Customers
+
+| Email | Password |
+|-------|----------|
+| `khachhang@cusc.com` | `user` |
+| `khachhang2@cusc.com` | `user` |
+
+---
+
+## 5. Troubleshooting
+
+### Error: "Cannot Login"
+
+**Cause:**
+- Incorrect email or password
+- Account disabled
+
+**Solution:**
+- Recheck email and password
+- Try logging in again
+- If you forgot password, contact admin to reset
+
+### Error: "Cannot Add to Cart"
+
+**Cause:**
+- Product is out of stock
+- Quantity entered exceeds available stock
+- Not logged in
+
+**Solution:**
+- Ensure product is in stock
+- Check stock quantity
+- Log in before shopping
+
+### Error: "Checkout Failed"
+
+**Cause:**
+- Cart is empty
+- Incomplete shipping information
+- Server error
+
+**Solution:**
+- Check cart has products
+- Complete all shipping information
+- Contact admin if error persists
+
+### Error: "Page Not Loading"
+
+**Cause:**
+- Server is not running
+- Internet connection interrupted
+
+**Solution:**
+- Check XAMPP has started Apache and MySQL
+- Check internet connection
+- Refresh page (F5)
+- Clear browser cache
+
+### Error: "Images Not Displaying"
+
+**Cause:**
+- Image file path is incorrect
+- Image file is deleted
+
+**Solution:**
+- Check file path in database
+- Re-upload image
+- Clear browser cache
+
+---
+
+## 6. Usage Tips
+
+### Tip 1: Quick Search
+
+Use the search feature with specific keywords to find products faster.
+
+### Tip 2: Compare Prices
+
+Sort products by price to compare and choose the cheapest option.
+
+### Tip 3: Read Reviews
+
+Before buying, read reviews from other customers to check product quality.
+
+### Tip 4: Check Expiration Date
+
+For food products, check expiration date before delivery.
+
+### Tip 5: Save Favorite Products
+
+Add favorite products to wishlist for later purchase.
+
+---
+
+## 7. Support
+
+If you encounter any issues, please:
+
+1. Review this guide
+2. Contact admin: `admin@cusc.com`
+3. Or find the **"Contact"** page to send inquiries
+
+---
+
+**Happy shopping!**

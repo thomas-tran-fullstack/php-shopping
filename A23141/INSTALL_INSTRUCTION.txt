@@ -1,0 +1,186 @@
+# WebShop Project Installation Guide
+
+## 1. System Requirements
+
+The WebShop project is built on the CodeIgniter framework and requires the following tools:
+
+- **XAMPP** (includes Apache, MySQL, PHP)
+- **VS Code** (for source code editing)
+
+---
+
+## 2. Download Required Applications
+
+### 2.1 Download XAMPP
+
+XAMPP is an integrated software package containing Apache, MySQL, PHP and Perl. You can download XAMPP from:
+
+**Download Link:** https://www.apachefriends.org/download.html
+
+Choose the XAMPP version that matches your operating system (Windows).
+
+### 2.2 Download VS Code
+
+VS Code is a powerful source code editor developed by Microsoft.
+
+**Download Link:** https://code.visualstudio.com/download
+
+Choose the version that matches your operating system (Windows).
+
+---
+
+## 3. Install XAMPP
+
+### Step 1: Install XAMPP
+
+1. Run the XAMPP installation file you just downloaded
+2. Choose the default installation path: `C:\xampp`
+3. Complete the installation process
+
+### Step 2: Start XAMPP
+
+1. Right-click on **XAMPP Control Panel** and select **"Run as administrator"**
+2. In the XAMPP Control Panel window:
+   - Click the **"Start"** button next to **Apache**
+   - Click the **"Start"** button next to **MySQL**
+   
+3. Wait until both services display "Running" status
+
+---
+
+## 4. Install VS Code
+
+1. Run the VS Code installation file you just downloaded
+2. Follow the installation wizard steps
+3. Complete the installation process
+
+---
+
+## 5. Extract and Set Up Source Code
+
+### Step 1: Extract the Project
+
+1. Download the project to your computer (as a compressed file)
+2. Extract the source code to the path: **`C:\xampp\htdocs`**
+3. **Important Note:** Extract the **`webshop`** folder directly to `C:\xampp\htdocs`, not the `A23141/webshop` folder
+
+   The directory structure should look like this:
+   ```
+   C:\xampp\htdocs\
+   └── webshop\
+       ├── application\
+       ├── system\
+       ├── public\
+       ├── database\
+       ├── index.php
+       └── ...
+   ```
+
+---
+
+## 6. Create Database and Import Data
+
+### Step 1: Access PhpMyAdmin
+
+1. Open a web browser (Chrome, Firefox, etc.)
+2. Access URL: `http://localhost/phpmyadmin/`
+3. Log in with XAMPP default credentials
+
+### Step 2: Create Database
+
+1. Click on the **"Databases"** tab
+2. In the **"Create new database"** field, enter the name: **`northwind`**
+3. Choose Collation: **`utf8mb4_general_ci`** (supports Vietnamese and other languages)
+4. Click the **"Create"** button
+
+### Step 3: Import Data
+
+1. Select the **`northwind`** database you just created
+2. Click on the **"Import"** tab
+3. Click **"Choose File"** button and navigate to the file:
+   ```
+   C:\xampp\htdocs\webshop\database\northwind.sql
+   ```
+4. Click the **"Import"** button to import the data
+
+   Wait until you see the message "Import has been successfully finished"
+
+---
+
+## 7. Configure PHP Environment Variable
+
+To run PHP commands from anywhere in Command Prompt or PowerShell, add the PHP path to the PATH environment variable.
+
+### Step 1: Open System Environment Variables
+
+1. Press **Windows Key** on your keyboard
+2. Type: **"Edit the system environment variables"**
+3. Click the first result
+
+### Step 2: Edit PATH Variable
+
+1. In the **"System Properties"** window, click **"Environment Variables..."** button
+2. In the **"System variables"** section, find and select **"Path"**
+3. Click the **"Edit"** button
+4. Click the **"New"** button
+5. Paste the following path:
+   ```
+   C:\xampp\php
+   ```
+6. Click **"OK"** to save the changes
+
+---
+
+## 8. Run the Web Application
+
+### Access WebShop
+
+1. Open a web browser (Chrome, Firefox, etc.)
+2. Access URL: **`http://localhost/webshop/`**
+3. The web shopping application will be displayed
+
+---
+
+## 9. Troubleshooting
+
+### Error: "Cannot connect to server"
+
+- **Solution:** Make sure XAMPP has started Apache and MySQL (run with admin privileges)
+
+### Error: "No such file or directory"
+
+- **Solution:** Check that the northwind.sql file path is correct
+
+### Error: "502 Bad Gateway"
+
+- **Solution:** Restart Apache from XAMPP Control Panel
+
+### Error: "Character encoding issue"
+
+- **Solution:** Verify that the database collation is `utf8mb4_general_ci`
+
+---
+
+## 10. Next Steps
+
+After successful installation:
+
+1. Open VS Code
+2. Click **"File"** → **"Open Folder"**
+3. Select the folder: `C:\xampp\htdocs\webshop`
+4. Start editing the source code
+
+---
+
+## 11. Support
+
+If you encounter any issues during installation, please:
+
+- Review the steps above
+- Check the official documentation: 
+  - XAMPP: https://www.apachefriends.org/
+  - CodeIgniter: https://codeigniter.com/
+
+---
+
+**Good luck with your installation!**

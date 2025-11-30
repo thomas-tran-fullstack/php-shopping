@@ -1,0 +1,542 @@
+# Hướng Dẫn Sử Dụng Trang Web WebShop
+
+## Mục Lục
+
+1. [Giới Thiệu](#1-giới-thiệu)
+2. [Hướng Dẫn Sử Dụng Admin](#2-hướng-dẫn-sử-dụng-trang-admin)
+3. [Hướng Dẫn Sử Dụng Trang Mua Sắm (Client)](#3-hướng-dẫn-sử-dụng-trang-mua-sắm-client)
+4. [Tài Khoản Mặc Định](#4-tài-khoản-mặc-định)
+5. [Khắc Phục Sự Cố](#5-khắc-phục-sự-cố)
+
+---
+
+## 1. Giới Thiệu
+
+WebShop là một ứng dụng web mua sắm trực tuyến với hai loại người dùng chính:
+
+- **Admin (Quản trị viên):** Quản lý sản phẩm, danh mục, đơn hàng, khách hàng, và banner quảng cáo
+- **Khách hàng (Client):** Duyệt sản phẩm, mua sắm, thanh toán, và quản lý đơn hàng
+
+---
+
+## 2. Hướng Dẫn Sử Dụng Trang Admin
+
+### 2.1 Truy Cập Trang Admin
+
+1. Mở trình duyệt web
+2. Nhập URL: **`http://localhost/webshop/admin`**
+3. Trang đăng nhập Admin sẽ hiển thị
+
+### 2.2 Đăng Nhập Admin
+
+1. Nhập **Email**: `admin@cusc.com`
+2. Nhập **Mật khẩu**: `admin`
+3. Nhấp nút **"Đăng Nhập"**
+4. Nếu thành công, bạn sẽ được chuyển hướng đến trang Dashboard Admin
+
+### 2.3 Các Chức Năng Quản Lý
+
+#### A. Quản Lý Sản Phẩm (CRUD - Create, Read, Update, Delete)
+
+**Truy cập:** Tìm menu **"Sản Phẩm"** hoặc **"Products"**
+
+**Chức năng:**
+- **Xem danh sách:** Hiển thị tất cả sản phẩm với thông tin cơ bản
+- **Thêm sản phẩm mới:**
+  1. Nhấp nút **"Thêm Sản Phẩm"** hoặc **"Add New"**
+  2. Nhập thông tin sản phẩm:
+     - Tên sản phẩm
+     - Mô tả sản phẩm
+     - Giá bán
+     - Số lượng tồn kho
+     - Danh mục sản phẩm
+     - Hình ảnh sản phẩm
+  3. Nhấp **"Lưu"** để tạo sản phẩm
+
+- **Chỉnh sửa sản phẩm:**
+  1. Nhấp vào tên sản phẩm hoặc nút **"Sửa"**
+  2. Thay đổi thông tin cần thiết
+  3. Nhấp **"Cập Nhật"** để lưu thay đổi
+
+- **Xóa sản phẩm:**
+  1. Tìm sản phẩm cần xóa
+  2. Nhấp nút **"Xóa"** hoặc **"Delete"**
+  3. Xác nhận khi hỏi
+
+#### B. Quản Lý Danh Mục (Categories)
+
+**Truy cập:** Tìm menu **"Danh Mục"** hoặc **"Categories"**
+
+**Chức năng:**
+- **Xem danh sách danh mục**
+- **Thêm danh mục mới:**
+  1. Nhấp nút **"Thêm Danh Mục"**
+  2. Nhập tên danh mục
+  3. Nhấp **"Lưu"**
+
+- **Chỉnh sửa danh mục:**
+  1. Nhấp vào tên danh mục
+  2. Thay đổi thông tin
+  3. Nhấp **"Cập Nhật"**
+
+- **Xóa danh mục:**
+  1. Nhấp nút **"Xóa"**
+  2. Xác nhận xóa
+
+#### C. Quản Lý Slider (Banner Quảng Cáo)
+
+**Truy cập:** Tìm menu **"Slider"** hoặc **"Banners"**
+
+**Chức năng:**
+- **Xem danh sách slider/banner**
+- **Thêm slider mới:**
+  1. Nhấp nút **"Thêm Slider"**
+  2. Nhập tiêu đề banner
+  3. Tải lên hình ảnh banner
+  4. Nhập đường link (nếu có)
+  5. Nhấp **"Lưu"**
+
+- **Chỉnh sửa slider:**
+  1. Nhấp vào banner cần chỉnh sửa
+  2. Thay đổi thông tin
+  3. Nhấp **"Cập Nhật"**
+
+- **Xóa slider:**
+  1. Nhấp nút **"Xóa"**
+  2. Xác nhận xóa
+
+#### D. Quản Lý Nhân Viên (Chỉ với role thấp hơn)
+
+**Truy cập:** Tìm menu **"Nhân Viên"** hoặc **"Staff"**
+
+**Chức năng:**
+- **Xem danh sách nhân viên**
+- **Thêm nhân viên mới:**
+  1. Nhấp nút **"Thêm Nhân Viên"**
+  2. Nhập thông tin:
+     - Tên nhân viên
+     - Email
+     - Mật khẩu
+     - Quyền hạn (Role)
+  3. Nhấp **"Lưu"**
+
+- **Chỉnh sửa nhân viên:**
+  1. Nhấp vào tên nhân viên
+  2. Thay đổi thông tin
+  3. Nhấp **"Cập Nhật"**
+
+- **Xóa nhân viên:**
+  1. Nhấp nút **"Xóa"**
+  2. Xác nhận xóa
+
+**Lưu ý:** Chỉ admin hoặc nhân viên có role cao hơn mới có thể quản lý nhân viên
+
+### 2.4 Quản Lý Đơn Hàng
+
+**Truy cập:** Tìm menu **"Đơn Hàng"** hoặc **"Orders"**
+
+#### Xem Chi Tiết Hóa Đơn
+
+1. Nhấp vào mã đơn hàng hoặc nút **"Chi Tiết"**
+2. Cửa sổ hiển thị:
+   - Thông tin khách hàng
+   - Danh sách sản phẩm trong đơn
+   - Tổng tiền
+   - Trạng thái đơn hàng
+
+#### Xác Nhận Thanh Toán
+
+1. Mở chi tiết đơn hàng
+2. Tìm nút **"Xác Nhận Thanh Toán"** hoặc **"Confirm Payment"**
+3. Nhấp để xác nhận khách hàng đã thanh toán
+4. Trạng thái sẽ cập nhật thành **"Đã Thanh Toán"**
+
+#### Quản Lý Trạng Thái Gửi Hàng
+
+**Các trạng thái có sẵn:**
+- Chưa gửi hàng
+- Xác nhận đã gửi hàng
+- Đã giao hàng
+- Đơn hủy
+
+**Thay đổi trạng thái:**
+1. Mở chi tiết đơn hàng
+2. Tìm dropdown **"Trạng Thái"**
+3. Chọn trạng thái mới
+4. Nhấp **"Cập Nhật"**
+
+#### Hủy Đơn Hàng
+
+**Có thể hủy khi:**
+- Trạng thái là **"Chưa gửi hàng"** hoặc **"Xác nhận đã gửi hàng"**
+
+**Cách hủy:**
+1. Mở chi tiết đơn hàng
+2. Nhấp nút **"Hủy Đơn"** hoặc **"Cancel Order"**
+3. Xác nhận hủy khi hỏi
+
+### 2.5 Quản Lý Khách Hàng
+
+**Truy cập:** Tìm menu **"Khách Hàng"** hoặc **"Customers"**
+
+#### Xem Chi Tiết Khách Hàng
+
+1. Nhấp vào tên khách hàng hoặc nút **"Chi Tiết"**
+2. Cửa sổ hiển thị:
+   - Thông tin cá nhân (Tên, Email, Số điện thoại, Địa chỉ)
+   - Tất cả đơn hàng đã đặt
+   - Tổng tiền chi tiêu
+   - Lịch sử giao dịch
+
+#### Xem Đơn Hàng Của Khách Hàng
+
+1. Mở chi tiết khách hàng
+2. Tìm phần **"Lịch Sử Đơn Hàng"** hoặc **"Order History"**
+3. Danh sách tất cả đơn hàng sẽ hiển thị
+
+#### Xóa Lịch Sử Đơn Hàng
+
+1. Mở chi tiết khách hàng
+2. Tìm nút **"Xóa Lịch Sử"** hoặc **"Clear History"** (nếu có)
+3. Xác nhận xóa khi hỏi
+
+**Lưu ý:** Hành động này có thể không thể hoàn tác
+
+---
+
+## 3. Hướng Dẫn Sử Dụng Trang Mua Sắm (Client)
+
+### 3.1 Truy Cập Trang Mua Sắm
+
+1. Mở trình duyệt web
+2. Nhập URL: **`http://localhost/webshop/`**
+3. Trang chủ mua sắm sẽ hiển thị
+
+### 3.2 Đăng Nhập / Đăng Ký Tài Khoản
+
+#### Đăng Nhập
+
+1. Nhấp nút **"Đăng Nhập"** ở góc trên cùng bên phải
+2. Nhập **Email** và **Mật khẩu**
+3. Nhấp nút **"Đăng Nhập"**
+
+**Tài khoản mẫu:**
+- Email: `khachhang@cusc.com` | Mật khẩu: `user`
+- Email: `khachhang2@cusc.com` | Mật khẩu: `user`
+
+#### Đăng Ký Tài Khoản Mới
+
+1. Nhấp nút **"Đăng Ký"** hoặc **"Register"**
+2. Nhập thông tin:
+   - **Họ và Tên:** Tên đầy đủ của bạn
+   - **Email:** Địa chỉ email hợp lệ
+   - **Số Điện Thoại:** Số điện thoại liên lạc
+   - **Địa Chỉ:** Địa chỉ giao hàng
+   - **Mật Khẩu:** Mật khẩu (ít nhất 6 ký tự)
+   - **Xác Nhận Mật Khẩu:** Nhập lại mật khẩu
+3. Nhấp nút **"Đăng Ký"**
+4. Tài khoản sẽ được tạo và bạn sẽ được tự động đăng nhập
+
+### 3.3 Duyệt và Tìm Kiếm Sản Phẩm
+
+#### Duyệt Theo Danh Mục
+
+1. Ở menu bên trái hoặc phía trên, chọn **danh mục sản phẩm**
+2. Danh sách sản phẩm trong danh mục sẽ hiển thị
+
+#### Tìm Kiếm Sản Phẩm
+
+1. Tìm ô **"Tìm Kiếm"** ở phía trên trang
+2. Nhập từ khóa sản phẩm (ví dụ: "áo", "quần", "giày")
+3. Nhấp nút **"Tìm"** hoặc nhấn **Enter**
+4. Kết quả tìm kiếm sẽ hiển thị
+
+#### Sắp Xếp Sản Phẩm
+
+1. Tìm dropdown **"Sắp Xếp"** hoặc **"Sort by"**
+2. Chọn tùy chọn:
+   - Mới nhất
+   - Giá: Thấp → Cao
+   - Giá: Cao → Thấp
+   - Bán chạy nhất
+   - Bình luận cao nhất
+
+### 3.4 Xem Chi Tiết Sản Phẩm
+
+1. Nhấp vào hình ảnh hoặc tên sản phẩm
+2. Trang chi tiết sản phẩm sẽ mở ra với:
+   - **Hình ảnh sản phẩm** (có thể phóng to)
+   - **Tên sản phẩm**
+   - **Giá bán**
+   - **Mô tả chi tiết**
+   - **Số sao đánh giá** từ khách hàng khác
+   - **Bình luận của khách hàng**
+   - **Số lượng tồn kho**
+
+### 3.5 Thêm Sản Phẩm Vào Giỏ Hàng
+
+1. Ở trang chi tiết sản phẩm, tìm ô **"Số Lượng"**
+2. Nhập số lượng cần mua (phải lớn hơn 0)
+3. Nhấp nút **"Thêm Vào Giỏ"** hoặc **"Add to Cart"**
+4. Thông báo "Đã thêm vào giỏ hàng" sẽ hiển thị
+5. Giỏ hàng sẽ cập nhật số lượng sản phẩm
+
+### 3.6 Quản Lý Giỏ Hàng
+
+#### Xem Giỏ Hàng
+
+1. Nhấp vào **biểu tượng giỏ hàng** ở phía trên cùng bên phải
+2. Danh sách sản phẩm trong giỏ sẽ hiển thị với:
+   - Tên sản phẩm
+   - Giá đơn vị
+   - Số lượng
+   - Thành tiền
+
+#### Thay Đổi Số Lượng
+
+1. Ở giỏ hàng, tìm ô **"Số Lượng"** của sản phẩm
+2. Thay đổi số lượng
+3. Thành tiền sẽ tự động cập nhật
+
+#### Xóa Sản Phẩm Khỏi Giỏ Hàng
+
+1. Tìm nút **"Xóa"** hoặc **"Remove"** bên cạnh sản phẩm
+2. Nhấp để xóa
+3. Sản phẩm sẽ bị xóa khỏi giỏ hàng
+
+#### Xem Tổng Tiền
+
+1. Ở cuối giỏ hàng, tìm phần **"Tóm Tắt Đơn Hàng"**
+2. Hiển thị:
+   - **Tổng tiền hàng:** Tổng giá trị sản phẩm
+   - **Phí vận chuyển:** (nếu có)
+   - **Tổng cộng:** Tổng tiền phải trả
+
+### 3.7 Thanh Toán (Checkout)
+
+1. Ở giỏ hàng, nhấp nút **"Thanh Toán"** hoặc **"Checkout"**
+2. Trang thanh toán sẽ mở ra với các bước:
+
+#### Bước 1: Xác Nhận Thông Tin Giao Hàng
+
+1. Kiểm tra thông tin giao hàng:
+   - **Họ và Tên**
+   - **Số Điện Thoại**
+   - **Địa Chỉ**
+2. Sửa lại nếu cần thiết
+3. Nhấp **"Tiếp Tục"** hoặc **"Continue"**
+
+#### Bước 2: Chọn Phương Thức Thanh Toán
+
+1. Chọn một trong các phương thức:
+   - **Thanh toán khi nhận hàng (COD)**
+   - **Chuyển khoản ngân hàng**
+   - **Ví điện tử** (nếu có)
+2. Nhấp **"Tiếp Tục"**
+
+#### Bước 3: Xác Nhận Đơn Hàng
+
+1. Kiểm tra lại:
+   - Danh sách sản phẩm
+   - Tổng tiền
+   - Thông tin giao hàng
+   - Phương thức thanh toán
+2. Nhấp nút **"Xác Nhận Đặt Hàng"** hoặc **"Place Order"**
+3. Đơn hàng sẽ được tạo và một mã đơn hàng sẽ được cấp
+
+### 3.8 Xem Đơn Hàng
+
+#### Xem Lịch Sử Đơn Hàng
+
+1. Đăng nhập vào tài khoản
+2. Nhấp vào tên tài khoản ở góc trên phải → **"Tài Khoản"** hoặc **"My Account"**
+3. Tìm phần **"Lịch Sử Đơn Hàng"** hoặc **"Order History"**
+4. Danh sách tất cả đơn hàng sẽ hiển thị
+
+#### Xem Chi Tiết Đơn Hàng
+
+1. Nhấp vào mã đơn hàng
+2. Chi tiết đơn hàng sẽ mở ra với:
+   - Mã đơn hàng
+   - Ngày đặt hàng
+   - Trạng thái đơn hàng
+   - Danh sách sản phẩm
+   - Tổng tiền
+   - Thông tin giao hàng
+
+#### Theo Dõi Trạng Thái Đơn Hàng
+
+Các trạng thái có thể gặp:
+- **Chưa xác nhận:** Admin chưa xác nhận đơn hàng
+- **Đã xác nhận:** Admin đã xác nhận, đang chuẩn bị hàng
+- **Chưa gửi hàng:** Đơn hàng sẵn sàng để gửi
+- **Xác nhận đã gửi hàng:** Hàng đang trong quá trình vận chuyển
+- **Đã giao hàng:** Khách hàng đã nhận hàng
+- **Đã hủy:** Đơn hàng bị hủy
+
+### 3.9 Đánh Giá và Bình Luận Sản Phẩm
+
+#### Để Lại Bình Luận
+
+1. Mở trang chi tiết sản phẩm
+2. Cuộn xuống phần **"Bình Luận"** hoặc **"Reviews"**
+3. Nhập bình luận của bạn
+4. Nhấp nút **"Gửi Bình Luận"** hoặc **"Submit"**
+
+#### Đánh Giá Sao
+
+1. Ở phần bình luận, tìm **"Đánh Giá"** hoặc **"Rating"**
+2. Nhấp vào sao (1-5 sao)
+3. Gửi bình luận cùng với đánh giá
+
+### 3.10 Quản Lý Tài Khoản
+
+#### Xem Thông Tin Tài Khoản
+
+1. Đăng nhập và nhấp vào tên tài khoản ở góc trên phải
+2. Chọn **"Tài Khoản"** hoặc **"My Account"**
+3. Hiển thị thông tin:
+   - Họ và Tên
+   - Email
+   - Số Điện Thoại
+   - Địa Chỉ
+
+#### Cập Nhật Thông Tin
+
+1. Ở trang tài khoản, nhấp nút **"Chỉnh Sửa"** hoặc **"Edit"**
+2. Thay đổi thông tin cần thiết
+3. Nhấp **"Lưu Thay Đổi"** hoặc **"Save"**
+
+#### Đổi Mật Khẩu
+
+1. Ở trang tài khoản, tìm **"Đổi Mật Khẩu"** hoặc **"Change Password"**
+2. Nhập:
+   - **Mật Khẩu Cũ**
+   - **Mật Khẩu Mới**
+   - **Xác Nhận Mật Khẩu Mới**
+3. Nhấp **"Cập Nhật"**
+
+#### Đăng Xuất
+
+1. Nhấp vào tên tài khoản ở góc trên phải
+2. Chọn **"Đăng Xuất"** hoặc **"Logout"**
+3. Bạn sẽ được đăng xuất khỏi hệ thống
+
+---
+
+## 4. Tài Khoản Mặc Định
+
+### Admin
+
+| Loại | Giá Trị |
+|------|--------|
+| Email | `admin@cusc.com` |
+| Mật Khẩu | `admin` |
+| Quyền | Quản trị viên |
+
+### Khách Hàng
+
+| Email | Mật Khẩu |
+|-------|---------|
+| `khachhang@cusc.com` | `user` |
+| `khachhang2@cusc.com` | `user` |
+
+---
+
+## 5. Khắc Phục Sự Cố
+
+### Lỗi: "Không Thể Đăng Nhập"
+
+**Nguyên nhân:**
+- Email hoặc mật khẩu không chính xác
+- Tài khoản bị vô hiệu hóa
+
+**Giải pháp:**
+- Kiểm tra lại email và mật khẩu
+- Thử đăng nhập lại
+- Nếu quên mật khẩu, liên hệ admin để đặt lại
+
+### Lỗi: "Không Thể Thêm Vào Giỏ Hàng"
+
+**Nguyên nhân:**
+- Sản phẩm hết hàng
+- Số lượng nhập vào lớn hơn số hàng tồn
+- Chưa đăng nhập
+
+**Giải pháp:**
+- Đảm bảo sản phẩm còn hàng
+- Kiểm tra số lượng tồn kho
+- Đăng nhập trước khi mua
+
+### Lỗi: "Thanh Toán Thất Bại"
+
+**Nguyên nhân:**
+- Giỏ hàng trống
+- Thông tin giao hàng không đầy đủ
+- Lỗi server
+
+**Giải pháp:**
+- Kiểm tra giỏ hàng có sản phẩm
+- Cập nhật đầy đủ thông tin giao hàng
+- Liên hệ admin nếu lỗi vẫn tiếp diễn
+
+### Lỗi: "Trang Không Tải"
+
+**Nguyên nhân:**
+- Server không hoạt động
+- Kết nối internet bị gián đoạn
+
+**Giải pháp:**
+- Kiểm tra XAMPP đã khởi động Apache và MySQL
+- Kiểm tra kết nối internet
+- Làm mới trang (F5)
+- Xóa cache trình duyệt
+
+### Lỗi: "Hình Ảnh Không Hiển Thị"
+
+**Nguyên nhân:**
+- Đường dẫn file hình ảnh sai
+- File hình ảnh bị xóa
+
+**Giải pháp:**
+- Kiểm tra lại đường dẫn trong cơ sở dữ liệu
+- Upload lại hình ảnh
+- Xóa cache trình duyệt
+
+---
+
+## 6. Mẹo Sử Dụng
+
+### Mẹo 1: Tìm Kiếm Nhanh
+
+Sử dụng tính năng tìm kiếm với từ khóa cụ thể để tìm sản phẩm nhanh hơn.
+
+### Mẹo 2: So Sánh Giá
+
+Sắp xếp sản phẩm theo giá để so sánh và chọn sản phẩm rẻ nhất.
+
+### Mẹo 3: Đọc Bình Luận
+
+Trước khi mua, hãy đọc bình luận của khách hàng khác để biết chất lượng sản phẩm.
+
+### Mẹo 4: Kiểm Tra Hạn Sử Dụng
+
+Đối với sản phẩm thực phẩm, hãy kiểm tra hạn sử dụng trước khi giao.
+
+### Mẹo 5: Lưu Sản Phẩm Yêu Thích
+
+Thêm sản phẩm yêu thích vào wishlist để mua sau.
+
+---
+
+## 7. Liên Hệ Hỗ Trợ
+
+Nếu gặp bất kỳ vấn đề nào, vui lòng:
+
+1. Kiểm tra lại hướng dẫn này
+2. Liên hệ admin: `admin@cusc.com`
+3. Hoặc tìm trang **"Liên Hệ"** hoặc **"Contact"** để gửi thắc mắc
+
+---
+
+**Chúc bạn mua sắm vui vẻ!**
