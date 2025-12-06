@@ -34,7 +34,7 @@ CREATE TABLE `admin` (
 --
 
 INSERT INTO `admin` (`id`, `name`, `email`, `password`, `level`, `created`) VALUES
-(1, 'A23141', 'admin@cusc.com', '81dc9bdb52d04dc20036dbd8313ed055', 0, 2147483647);
+(1, 'A23141', 'admin@cusc.com', '21232f297a57a5a743894a0e4a801fc3', 0, 2147483647);
 
 
 -- --------------------------------------------------------
@@ -254,8 +254,8 @@ CREATE TABLE `user` (
 --
 
 INSERT INTO `user` (`id`, `name`, `email`, `password`, `phone`, `address`, `created`) VALUES
-(11, 'Khách Hàng 1', 'khachhang@utt.com', '81dc9bdb52d04dc20036dbd8313ed055', '0904165777', 'Thành Phố Triều Khúc', 2019),
-(12, 'Yêu Thầy Sơn', 'khachhang2@utt.com', '81dc9bdb52d04dc20036dbd8313ed055', '0305041555', 'Địa chỉ đại học hàng đầu Triều Khúc', 2019);
+(11, 'Tran Bao Toan', 'khachhang@cusc.com', 'ee11cbb19052e40b07aac0ca060c23ee', '0904165777', 'Thành Phố Cần Thơ', 2023),
+(12, 'Nguyen Van A', 'khachhang2@cusc.com', 'ee11cbb19052e40b07aac0ca060c23ee', '0305041555', 'Địa chỉ đại học hàng đầu Cần Thơ', 2023);
 
 --
 -- Chỉ mục cho các bảng đã đổ
